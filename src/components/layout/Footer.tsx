@@ -242,6 +242,17 @@ const Footer = () => {
             <div className="text-gray-400 text-sm">
               © {currentYear} Association of Indian Manufacturers and Services (AIMAS). All
               rights reserved.
+              <span className="block mt-1">
+                Technology Partner{" "}
+                <a
+                  href="https://skynetiks.com"
+                  target="_blank"
+                  rel="noopener"
+                  className="hover:text-primary-400 transition-colors underline"
+                >
+                  Skynetiks
+                </a>
+              </span>
             </div>
             <div className="flex space-x-6 text-sm">
               <Link
