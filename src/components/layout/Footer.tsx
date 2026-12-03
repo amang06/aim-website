@@ -20,7 +20,7 @@ const Footer = () => {
     { name: "Membership Types", href: "/membership/type" },
     { name: "Eligibility Criteria", href: "/membership/eligibility" },
     { name: "Apply Now", href: "/membership/apply" },
-    { name: "Download Form", href: "/downloads/AIM-Membership-Form.pdf" },
+    { name: "Download Form", href: "/downloads/AIMAS-Membership-Form.pdf" },
   ];
 
   return (

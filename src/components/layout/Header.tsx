@@ -27,7 +27,7 @@ const Header = () => {
         { name: "Apply Now", href: "/membership/apply" },
         {
           name: "Download Form",
-          href: "/downloads/AIM-Membership-Form.pdf",
+          href: "/downloads/AIMAS-Membership-Form.pdf",
           external: true,
         },
       ],
