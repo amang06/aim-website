@@ -10,9 +10,9 @@ import {
 } from "@/components/ui/Card";
 
 export const metadata: Metadata = {
-  title: "Contact Us - Association of Indian Manufacturers",
+  title: "Contact Us - Association of Indian Manufacturers and Services",
   description:
-    "Get in touch with AIM. Find our contact information, office locations, and send us your inquiries.",
+    "Get in touch with AIMAS. Find our contact information, office locations, and send us your inquiries.",
 };
 
 const officeHours = [
@@ -27,7 +27,7 @@ export default function ContactPage() {
       {/* Hero Section */}
       <PageHeader
         title="Contact Us"
-        subtitle="Get in touch with AIM"
+        subtitle="Get in touch with AIMAS"
         description="Have questions about membership, events, or our services? We're here to help. Reach out to us through any of the channels below."
       />
 
@@ -299,14 +299,14 @@ export default function ContactPage() {
               Frequently Asked Questions
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Quick answers to common questions about contacting AIM.
+              Quick answers to common questions about contacting AIMAS.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <Card>
               <CardHeader>
-                <CardTitle>How do I become an AIM member?</CardTitle>
+                <CardTitle>How do I become an AIMAS member?</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-gray-700">
@@ -332,11 +332,11 @@ export default function ContactPage() {
 
             <Card>
               <CardHeader>
-                <CardTitle>How can I attend AIM events?</CardTitle>
+                <CardTitle>How can I attend AIMAS events?</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-gray-700">
-                  AIM members receive priority access to all events. Non-members
+                  AIMAS members receive priority access to all events. Non-members
                   can also attend many events by registering in advance. Check
                   our events page for upcoming programs.
                 </p>

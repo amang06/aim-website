@@ -9,9 +9,9 @@ import {
 } from "@/components/ui/Card";
 
 export const metadata: Metadata = {
-  title: "States & Chapters - Association of Indian Manufacturers",
+  title: "States & Chapters - Association of Indian Manufacturers and Services",
   description:
-    "Explore AIM&apos;s network of state chapters across India. Find your local chapter and connect with manufacturers in your region.",
+    "Explore AIMAS&apos;s network of state chapters across India. Find your local chapter and connect with manufacturers in your region.",
 };
 
 const statesData = [
@@ -306,7 +306,7 @@ export default function StatesPage() {
       <PageHeader
         title="States & Chapters"
         subtitle="Our network across India"
-        description="Connect with AIM chapters in your state and access localized support, networking opportunities, and industry resources."
+        description="Connect with AIMAS chapters in your state and access localized support, networking opportunities, and industry resources."
       />
 
       {/* Quick Navigation */}
@@ -346,7 +346,7 @@ export default function StatesPage() {
               Our State Chapters
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Find your local AIM chapter and connect with manufacturers in your
+              Find your local AIMAS chapter and connect with manufacturers in your
               region. Each chapter provides localized support, networking
               events, and industry resources.
             </p>
@@ -417,7 +417,7 @@ export default function StatesPage() {
                         <CardTitle className="text-lg">
                           {chapter.name}
                         </CardTitle>
-                        <CardDescription>AIM Chapter</CardDescription>
+                        <CardDescription>AIMAS Chapter</CardDescription>
                       </CardHeader>
                       <CardContent>
                         <div className="space-y-3">
@@ -484,7 +484,7 @@ export default function StatesPage() {
             Can&apos;t Find Your Chapter?
           </h2>
           <p className="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
-            If there&apos;s no AIM chapter in your area, we can help you
+            If there&apos;s no AIMAS chapter in your area, we can help you
             establish one. Contact us to learn about the process and benefits of
             starting a local chapter.
           </p>
@@ -499,7 +499,7 @@ export default function StatesPage() {
               href="/membership"
               className="inline-flex items-center justify-center px-6 py-3 border border-white text-base font-medium rounded-md text-white hover:bg-white hover:text-primary-600 transition-colors"
             >
-              Join AIM
+              Join AIMAS
             </a>
           </div>
         </div>

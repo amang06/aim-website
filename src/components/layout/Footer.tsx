@@ -7,7 +7,7 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const quickLinks = [
-    { name: "About AIM", href: "/about" },
+    { name: "About AIMAS", href: "/about" },
     { name: "Membership", href: "/membership" },
     // { name: "States & Chapters", href: "/states" },
     { name: "News & Events", href: "/news" },
@@ -28,19 +28,19 @@ const Footer = () => {
       {/* Main Footer Content */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {/* AIM Info */}
+          {/* AIMAS Info */}
           <div className="lg:col-span-1">
             <div className="flex items-center space-x-3 mb-4">
               <Image
                 height={40}
                 width={40}
                 src="/images/logo.webp"
-                alt="AIM Logo"
+                alt="AIMAS Logo"
                 className="w-10 h-10 object-contain"
               />
               <div>
                 <h3 className="text-lg font-bold">
-                  Association of Indian Manufacturers
+                  Association of Indian Manufacturers and Services
                 </h3>
                 <p className="text-sm text-gray-300">
                   Empowering MSMEs in India
@@ -238,7 +238,7 @@ const Footer = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-400 text-sm">
-              © {currentYear} Association of Indian Manufacturers (AIM). All
+              © {currentYear} Association of Indian Manufacturers and Services (AIMAS). All
               rights reserved.
             </div>
             <div className="flex space-x-6 text-sm">

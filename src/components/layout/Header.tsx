@@ -10,7 +10,7 @@ const Header = () => {
   const navigation = [
     { name: "Home", href: "/" },
     {
-      name: "About AIM",
+      name: "About AIMAS",
       href: "/about",
       submenu: [
         { name: "Mission & Vision", href: "/about#mission" },
@@ -61,7 +61,7 @@ const Header = () => {
       {/* Announcement Banner */}
       <div className="bg-primary-600 text-white py-2 px-4 text-center text-sm">
         <p>
-          🎉 Join AIM and grow your business worldwide!
+          🎉 Join AIMAS and grow your business worldwide!
           <Link
             href="/membership/apply"
             className="underline ml-2 hover:text-primary-100"
@@ -81,12 +81,12 @@ const Header = () => {
                 height={40}
                 width={40}
                 src="/images/logo.webp"
-                alt="AIM Logo"
+                alt="AIMAS Logo"
                 className="w-10 h-10 object-contain"
               />
               <div className="hidden sm:block">
                 <h1 className="text-lg font-bold text-gray-900">
-                  Association of Indian <br></br> Manufacturers
+                  Association of Indian <br></br> Manufacturers and Services
                 </h1>
                 <p className="text-xs text-gray-600">
                   Empowering MSMEs in India

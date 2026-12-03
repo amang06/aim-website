@@ -24,11 +24,11 @@ interface EventCard {
 }
 
 export const metadata: Metadata = {
-  title: "Events | Association of Indian Manufacturers (AIM)",
+  title: "Events | Association of Indian Manufacturers and Services (AIMAS)",
   description:
     "Join us for exclusive events, workshops, and networking opportunities. Discover upcoming manufacturing events across India.",
   openGraph: {
-    title: "Events | AIM",
+    title: "Events | AIMAS",
     description:
       "Join us for exclusive events, workshops, and networking opportunities.",
     url: "https://aim.ind.in/events",

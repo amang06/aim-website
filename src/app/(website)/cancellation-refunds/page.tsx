@@ -3,9 +3,9 @@ import PageHeader from "@/components/sections/PageHeader";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/Card";
 
 export const metadata: Metadata = {
-  title: "Cancellation & Refund Policy - Association of Indian Manufacturers",
+  title: "Cancellation & Refund Policy - Association of Indian Manufacturers and Services",
   description:
-    "Learn about AIM's cancellation and refund policy for membership fees and services.",
+    "Learn about AIMAS's cancellation and refund policy for membership fees and services.",
 };
 
 export default function CancellationRefundsPage() {
@@ -33,7 +33,7 @@ export default function CancellationRefundsPage() {
             <CardContent className="space-y-6">
               <div className="prose prose-lg max-w-none">
                 <p className="text-gray-700 leading-relaxed">
-                  ASSOCIATION OF INDIAN MANUFACTURERS believes in helping its
+                  ASSOCIATION OF INDIAN MANUFACTURERS AND SERVICES believes in helping its
                   customers as far as possible, and has therefore a liberal
                   cancellation policy. Under this policy:
                 </p>
@@ -57,7 +57,7 @@ export default function CancellationRefundsPage() {
                       Perishable Items
                     </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      ASSOCIATION OF INDIAN MANUFACTURERS does not accept
+                      ASSOCIATION OF INDIAN MANUFACTURERS AND SERVICES does not accept
                       cancellation requests for perishable items like flowers,
                       eatables etc. However, refund/replacement can be made if
                       the customer establishes that the quality of product
@@ -110,7 +110,7 @@ export default function CancellationRefundsPage() {
                     </h3>
                     <p className="text-gray-700 leading-relaxed">
                       In case of any Refunds approved by the ASSOCIATION OF
-                      INDIAN MANUFACTURERS, it'll take Not Applicable for the
+                      INDIAN MANUFACTURERS AND SERVICES, it'll take Not Applicable for the
                       refund to be processed to the end customer.
                     </p>
                   </div>

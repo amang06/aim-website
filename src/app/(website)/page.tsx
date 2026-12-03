@@ -12,11 +12,11 @@ import type { Event, News, Media } from "@/../payload-types";
 
 export const metadata: Metadata = {
   title:
-    "Association of Indian Manufacturers (AIM) - Empowering MSMEs in India",
+    "Association of Indian Manufacturers and Services (AIMAS) - Empowering MSMEs in India",
   description:
-    "Association of Indian Manufacturers (AIM) is dedicated to empowering Micro, Small and Medium Enterprises (MSMEs) across India through advocacy, networking, and support services.",
+    "Association of Indian Manufacturers and Services (AIMAS) is dedicated to empowering Micro, Small and Medium Enterprises (MSMEs) across India through advocacy, networking, and support services.",
   openGraph: {
-    title: "Association of Indian Manufacturers (AIM)",
+    title: "Association of Indian Manufacturers and Services (AIMAS)",
     description:
       "Empowering Micro, Small and Medium Enterprises (MSMEs) across India",
     url: "https://aim.ind.in",
@@ -28,8 +28,8 @@ const heroSlides = [
     title: "Empowering Indian Manufacturers",
     subtitle: "Building a stronger, more competitive manufacturing sector",
     description:
-      "Association of Indian Manufacturers (AIM) is dedicated to supporting Micro, Small and Medium Enterprises (MSMEs) across India through comprehensive advocacy, networking, and development programs.",
-    ctaText: "About AIM",
+      "Association of Indian Manufacturers and Services (AIMAS) is dedicated to supporting Micro, Small and Medium Enterprises (MSMEs) across India through comprehensive advocacy, networking, and development programs.",
+    ctaText: "About AIMAS",
     ctaHref: "/about",
     backgroundImage: "/images/hero/bg-1.avif",
     overlay: true,
@@ -49,7 +49,7 @@ const heroSlides = [
     subtitle: "Connect with industry leaders and peers",
     description:
       "Join our extensive network of manufacturers, participate in exclusive events, and build meaningful partnerships that drive business growth and innovation.",
-    ctaText: "Join AIM",
+    ctaText: "Join AIMAS",
     ctaHref: "/membership/apply",
     backgroundImage: "/images/hero/bg-3.avif",
     overlay: true,
@@ -144,7 +144,7 @@ async function getEventsAndNews() {
     // Fallback to static data if Payload is not available
     const upcomingEvents = [
       {
-        title: "AIM Annual Conference 2024",
+        title: "AIMAS Annual Conference 2024",
         date: "January 25-26, 2024",
         time: "9:00 AM - 6:00 PM",
         location: "Lucknow, Uttar Pradesh",
@@ -180,10 +180,10 @@ async function getEventsAndNews() {
 
     const latestNews = [
       {
-        title: "AIM Annual Conference 2024 Registration Open",
+        title: "AIMAS Annual Conference 2024 Registration Open",
         date: "December 15, 2024",
         excerpt:
-          "Join us for the biggest gathering of Indian manufacturers. Early bird registration now open with special discounts for AIM members.",
+          "Join us for the biggest gathering of Indian manufacturers. Early bird registration now open with special discounts for AIMAS members.",
         image: "/images/hero/bg-1.avif",
         href: "/news/annual-conference-2024",
         category: "Events",
@@ -192,13 +192,13 @@ async function getEventsAndNews() {
         title: "New Policy Framework for MSME Digital Transformation",
         date: "December 10, 2024",
         excerpt:
-          "AIM releases comprehensive guidelines for MSME digital transformation and Industry 4.0 adoption. Download the policy document now.",
+          "AIMAS releases comprehensive guidelines for MSME digital transformation and Industry 4.0 adoption. Download the policy document now.",
         image: "/images/hero/bg-2.avif",
         href: "/news/msme-digital-transformation-policy",
         category: "Policy",
       },
       {
-        title: "AIM Launches Skill Development Program in Karnataka",
+        title: "AIMAS Launches Skill Development Program in Karnataka",
         date: "December 5, 2024",
         excerpt:
           "New training initiative to enhance manufacturing skills and create employment opportunities. Over 500 workers to be trained.",
@@ -308,11 +308,11 @@ export default async function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              AIM by the Numbers
+              AIMAS by the Numbers
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Discover the impact and reach of the Association of Indian
-              Manufacturers across India.
+              Manufacturers and Services across India.
             </p>
           </div>
 
@@ -531,7 +531,7 @@ export default async function Home() {
                 <div className="w-32 h-32 rounded-full overflow-hidden relative">
                   <Image
                     src="/images/leadership/president.webp"
-                    alt="AIM President"
+                    alt="AIMAS President"
                     fill
                     className="object-cover"
                     sizes="128px"
@@ -542,14 +542,14 @@ export default async function Home() {
               <div className="flex-1 text-gray-700 leading-relaxed space-y-4">
                 <p className="text-lg italic">
                   I am honored and privileged to serve as the President of the
-                  Association of Indian Manufacturers (AIM). Together, we embark
+                  Association of Indian Manufacturers and Services (AIMAS). Together, we embark
                   on a journey to empower Indian manufacturers and drive global
                   excellence in the ever-evolving landscape of the manufacturing
                   industry.
                 </p>
 
                 <p className="italic">
-                  At AIM, our mission is clear: to foster a vibrant
+                  At AIMAS, our mission is clear: to foster a vibrant
                   manufacturing ecosystem that thrives on innovation,
                   sustainability, and competitiveness. As President, my focus is
                   on advocating for policies that support our members, creating
@@ -557,7 +557,7 @@ export default async function Home() {
                 </p>
 
                 <p className="italic">
-                  I invite each one of you to join AIM and be part of a united
+                  I invite each one of you to join AIMAS and be part of a united
                   front that amplifies our collective voice. Together, we can
                   shape policies, influence regulations, and bring about
                   positive change. Through our network and collaborations, we
@@ -567,8 +567,8 @@ export default async function Home() {
 
                 <div className="pt-4">
                   <p className="font-semibold text-primary-600">
-                    Mr. Mahmohan Agarwal<br></br>
-                    AIM President
+                    Mr. Kulmani Gupta<br></br>
+                    AIMAS President
                   </p>
                 </div>
               </div>
@@ -581,7 +581,7 @@ export default async function Home() {
       <section className="py-20 bg-primary-600 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">
-            Ready to Join AIM?
+            Ready to Join AIMAS?
           </h2>
           <p className="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
             Become part of India&apos;s largest network of manufacturers and

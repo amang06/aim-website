@@ -16,7 +16,7 @@ export default function EligibilityPage() {
       <PageHeader
         title="Membership Eligibility"
         subtitle="Requirements & Criteria"
-        description="Understand the eligibility criteria and requirements for different AIM membership categories."
+        description="Understand the eligibility criteria and requirements for different AIMAS membership categories."
         ctaText="Apply Now"
         ctaHref="/membership/apply"
         height="medium"
@@ -628,7 +628,7 @@ export default function EligibilityPage() {
                       </li>
                       <li className="flex items-start">
                         <span className="text-indigo-600 mr-2">•</span>
-                        <span>Long-term commitment to AIM objectives</span>
+                        <span>Long-term commitment to AIMAS objectives</span>
                       </li>
                       <li className="flex items-start">
                         <span className="text-indigo-600 mr-2">•</span>
@@ -655,7 +655,7 @@ export default function EligibilityPage() {
           </h2>
           <p className="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
             If you meet the eligibility criteria, start your application process
-            today and join AIM&apos;s growing network of manufacturers.
+            today and join AIMAS&apos;s growing network of manufacturers.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <LearnMoreButton

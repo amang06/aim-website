@@ -20,22 +20,22 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: {
     default:
-      "Association of Indian Manufacturers (AIM) - Empowering MSMEs in India",
-    template: "%s | Association of Indian Manufacturers (AIM)",
+      "Association of Indian Manufacturers and Services (AIMAS) - Empowering MSMEs in India",
+    template: "%s | Association of Indian Manufacturers and Services (AIMAS)",
   },
   description:
-    "Association of Indian Manufacturers (AIM) is dedicated to empowering Micro, Small and Medium Enterprises (MSMEs) across India through advocacy, networking, and support services.",
+    "Association of Indian Manufacturers and Services (AIMAS) is dedicated to empowering Micro, Small and Medium Enterprises (MSMEs) across India through advocacy, networking, and support services.",
   keywords: [
-    "AIM",
-    "Association of Indian Manufacturers",
+    "AIMAS",
+    "Association of Indian Manufacturers and Services",
     "MSME",
     "Manufacturing",
     "India",
     "Business Association",
   ],
-  authors: [{ name: "Association of Indian Manufacturers" }],
-  creator: "Association of Indian Manufacturers",
-  publisher: "Association of Indian Manufacturers",
+  authors: [{ name: "Association of Indian Manufacturers and Services" }],
+  creator: "Association of Indian Manufacturers and Services",
+  publisher: "Association of Indian Manufacturers and Services",
   formatDetection: {
     email: false,
     address: false,
@@ -56,14 +56,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://aim.ind.in",
-    title: "Association of Indian Manufacturers (AIM)",
+    title: "Association of Indian Manufacturers and Services (AIMAS)",
     description:
       "Empowering Micro, Small and Medium Enterprises (MSMEs) across India",
-    siteName: "Association of Indian Manufacturers",
+    siteName: "Association of Indian Manufacturers and Services",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Association of Indian Manufacturers (AIM)",
+    title: "Association of Indian Manufacturers and Services (AIMAS)",
     description: "Empowering MSMEs across India",
   },
   robots: {

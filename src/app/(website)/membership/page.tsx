@@ -14,7 +14,7 @@ export default function MembershipPage() {
   return (
     <div className="min-h-screen">
       <PageHeader
-        title="Join AIM Membership"
+        title="Join AIMAS Membership"
         subtitle="Empowering Indian Manufacturers Together"
         description="Become part of India's premier manufacturing association and unlock opportunities for growth, networking, and advocacy."
         ctaText="Apply Now"
@@ -27,10 +27,10 @@ export default function MembershipPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Why Join AIM?
+              Why Join AIMAS?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Join thousands of manufacturers across India who trust AIM to
+              Join thousands of manufacturers across India who trust AIMAS to
               represent their interests and drive industry growth.
             </p>
           </div>
@@ -231,10 +231,10 @@ export default function MembershipPage() {
       <section className="py-16 bg-primary-600">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready to Join AIM?
+            Ready to Join AIMAS?
           </h2>
           <p className="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
-            Start your journey with AIM today and become part of India&apos;s
+            Start your journey with AIMAS today and become part of India&apos;s
             most influential manufacturing association.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

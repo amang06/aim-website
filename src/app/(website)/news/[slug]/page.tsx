@@ -70,7 +70,7 @@ export async function generateMetadata({
     }
 
     return {
-      title: `${news.title} | AIM News`,
+      title: `${news.title} | AIMAS News`,
       description: news.excerpt,
       openGraph: {
         title: news.title,
@@ -121,7 +121,7 @@ export default async function NewsPage({ params }: NewsPageProps) {
         <PageHeader
           title={news.title}
           subtitle={`${formatDate(news.publishedDate)} • ${
-            news.author || "AIM Editorial Team"
+            news.author || "AIMAS Editorial Team"
           }`}
           backgroundImage={getMediaUrl(news.featuredImage)}
         />
@@ -278,7 +278,7 @@ export default async function NewsPage({ params }: NewsPageProps) {
                           Author
                         </p>
                         <p className="text-sm text-gray-600">
-                          {news.author || "AIM Editorial Team"}
+                          {news.author || "AIMAS Editorial Team"}
                         </p>
                         {news.authorDesignation && (
                           <p className="text-xs text-gray-500">

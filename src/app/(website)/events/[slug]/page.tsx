@@ -55,7 +55,7 @@ export async function generateMetadata({
     }
 
     return {
-      title: `${event.title} | AIM Events`,
+      title: `${event.title} | AIMAS Events`,
       description: event.excerpt,
       openGraph: {
         title: event.title,

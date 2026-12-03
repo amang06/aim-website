@@ -32,7 +32,7 @@ export default async function MembershipTypesPage() {
       <PageHeader
         title="Membership Types"
         subtitle="Choose Your Category"
-        description="Learn about the different types of AIM membership and find the one that best suits your organization."
+        description="Learn about the different types of AIMAS membership and find the one that best suits your organization."
         ctaText="Apply Now"
         ctaHref="/membership/apply"
         height="medium"
@@ -614,7 +614,7 @@ export default async function MembershipTypesPage() {
               Special Membership Categories
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              AIM also offers special membership categories for individuals and
+              AIMAS also offers special membership categories for individuals and
               organizations that contribute significantly to the manufacturing
               sector.
             </p>
@@ -698,7 +698,7 @@ export default async function MembershipTypesPage() {
           </h2>
           <p className="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
             Find the perfect membership category for your organization and start
-            your journey with AIM today.
+            your journey with AIMAS today.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <LearnMoreButton

@@ -3,9 +3,9 @@ import PageHeader from "@/components/sections/PageHeader";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/Card";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy - Association of Indian Manufacturers",
+  title: "Privacy Policy - Association of Indian Manufacturers and Services",
   description:
-    "Learn how AIM collects, uses, and protects your personal information.",
+    "Learn how AIMAS collects, uses, and protects your personal information.",
 };
 
 export default function PrivacyPage() {
@@ -38,7 +38,7 @@ export default function PrivacyPage() {
                       1. Introduction
                     </h2>
                     <p className="text-gray-700 leading-relaxed">
-                      The Association of Indian Manufacturers (AIM) is committed
+                      The Association of Indian Manufacturers and Services (AIMAS) is committed
                       to protecting your privacy and personal information. This
                       Privacy Policy explains how we collect, use, disclose, and
                       safeguard your information when you visit our website or

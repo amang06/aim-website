@@ -58,7 +58,7 @@ function PaymentSuccessPageContent() {
         const a = document.createElement("a");
         a.style.display = "none";
         a.href = url;
-        a.download = `AIM-Invoice-${memberData.id}.pdf`;
+        a.download = `AIMAS-Invoice-${memberData.id}.pdf`;
         document.body.appendChild(a);
         a.click();
         window.URL.revokeObjectURL(url);

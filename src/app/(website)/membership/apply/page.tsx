@@ -395,8 +395,8 @@ export default function ApplyPage() {
     <div className="min-h-screen">
       <PageHeader
         title="Apply for Membership"
-        subtitle="Join AIM Today"
-        description="Complete the application form to become a member of the Association of Indian Manufacturers."
+        subtitle="Join AIMAS Today"
+        description="Complete the application form to become a member of the Association of Indian Manufacturers and Services."
         height="medium"
       />
 

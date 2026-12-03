@@ -126,7 +126,7 @@ const News: CollectionConfig = {
     {
       name: "author",
       type: "text",
-      defaultValue: "AIM Editorial Team",
+      defaultValue: "AIMAS Editorial Team",
       admin: {
         description: "Author of the news article",
       },

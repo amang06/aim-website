@@ -23,7 +23,7 @@ const JoinAIMButton: React.FC<JoinAIMButtonProps> = ({
   size = "default",
   variant = "outline",
   className = "bg-transparent",
-  text = "Join AIM",
+  text = "Join AIMAS",
   onClick,
   external = false,
 }) => {

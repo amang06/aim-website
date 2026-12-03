@@ -174,7 +174,7 @@ export function createPayUPaymentData(
   };
   const displayName =
     typeToName[membershipType as keyof typeof typeToName] || membershipType;
-  const productinfo = `AIM ${displayName}`;
+  const productinfo = `AIMAS ${displayName}`;
 
   const hashData = {
     key: config.merchantKey,

@@ -286,7 +286,7 @@ export default function Step5Review({
           />
           <div>
             <label className="text-sm text-gray-700">
-              I have read the Code of Conduct as applicable to members of AIM
+              I have read the Code of Conduct as applicable to members of AIMAS
               and I agree to abide by them in its complete letter and spirit. *
             </label>
           </div>
@@ -304,7 +304,7 @@ export default function Step5Review({
           <div>
             <label className="text-sm text-gray-700">
               By submitting the contact information, I am agreeing to receive
-              communication from AIM. Privacy Policy can be accessed by Privacy
+              communication from AIMAS. Privacy Policy can be accessed by Privacy
               Policy. *
             </label>
           </div>

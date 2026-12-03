@@ -49,7 +49,7 @@ export async function generateCertificate(
   // Add decorative corners
   drawCornerDecorations(doc, margin, pageWidth, pageHeight);
 
-  // Header - AIM Logo (image-based) - Load and display actual logo
+  // Header - AIMAS Logo (image-based) - Load and display actual logo
   try {
     const logoPath = path.join(process.cwd(), "public", "images", "logo.webp");
     const logoBuffer = fs.readFileSync(logoPath);
@@ -69,7 +69,7 @@ export async function generateCertificate(
     doc.setFontSize(26);
     doc.setTextColor(44, 82, 130);
     doc.setFont("helvetica", "bold");
-    const logoText = "AIM";
+    const logoText = "AIMAS";
     const logoX = (pageWidth - doc.getTextWidth(logoText)) / 2;
     doc.text(logoText, logoX, margin + 22);
   }
@@ -78,7 +78,7 @@ export async function generateCertificate(
   doc.setFontSize(20); // Increased from 18
   doc.setFont("helvetica", "bold");
   doc.setTextColor(44, 82, 130);
-  const orgName = "ASSOCIATION OF INDIAN MANUFACTURERS";
+  const orgName = "ASSOCIATION OF INDIAN MANUFACTURERS AND SERVICES";
   const orgX = (pageWidth - doc.getTextWidth(orgName)) / 2;
   doc.text(orgName, orgX, margin + 40); // Positioned below logo
 
@@ -208,7 +208,7 @@ export async function generateCertificate(
   // Organization text for President
   doc.setFont("helvetica", "normal");
   doc.setFontSize(8);
-  const presidentOrgText = "Association of Indian Manufacturers";
+  const presidentOrgText = "Association of Indian Manufacturers and Services";
   const presidentOrgWidth = doc.getTextWidth(presidentOrgText);
   const presidentOrgX = presidentX + (signatureWidth - presidentOrgWidth) / 2;
   doc.text(presidentOrgText, presidentOrgX, sigY + 3);
@@ -230,7 +230,7 @@ export async function generateCertificate(
   // Organization text for Secretary
   doc.setFont("helvetica", "normal");
   doc.setFontSize(8);
-  const secretaryOrgText = "Association of Indian Manufacturers";
+  const secretaryOrgText = "Association of Indian Manufacturers and Services";
   const secretaryOrgWidth = doc.getTextWidth(secretaryOrgText);
   const secretaryOrgX = secretaryX + (signatureWidth - secretaryOrgWidth) / 2;
   doc.text(secretaryOrgText, secretaryOrgX, sigY + 3);

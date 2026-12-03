@@ -3,9 +3,9 @@ import PageHeader from "@/components/sections/PageHeader";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/Card";
 
 export const metadata: Metadata = {
-  title: "Terms and Conditions - Association of Indian Manufacturers",
+  title: "Terms and Conditions - Association of Indian Manufacturers and Services",
   description:
-    "Read the terms and conditions for using AIM's website and services.",
+    "Read the terms and conditions for using AIMAS's website and services.",
 };
 
 export default function TermsConditionsPage() {
@@ -39,7 +39,7 @@ export default function TermsConditionsPage() {
                     </h2>
                     <p className="text-gray-700 leading-relaxed">
                       By accessing and using the Association of Indian
-                      Manufacturers (AIM) website and services, you accept and
+                      Manufacturers and Services (AIMAS) website and services, you accept and
                       agree to be bound by the terms and provision of this
                       agreement. If you do not agree to abide by the above,
                       please do not use this service.
@@ -52,7 +52,7 @@ export default function TermsConditionsPage() {
                     </h2>
                     <p className="text-gray-700 leading-relaxed mb-4">
                       Permission is granted to temporarily download one copy of
-                      the materials on AIM's website for personal,
+                      the materials on AIMAS's website for personal,
                       non-commercial transitory viewing only. This is the grant
                       of a license, not a transfer of title, and under this
                       license you may not:
@@ -65,7 +65,7 @@ export default function TermsConditionsPage() {
                       </li>
                       <li>
                         attempt to decompile or reverse engineer any software
-                        contained on AIM's website
+                        contained on AIMAS's website
                       </li>
                       <li>
                         remove any copyright or other proprietary notations from
@@ -79,7 +79,7 @@ export default function TermsConditionsPage() {
                       3. Membership Terms
                     </h2>
                     <p className="text-gray-700 leading-relaxed mb-4">
-                      AIM membership is subject to the following terms:
+                      AIMAS membership is subject to the following terms:
                     </p>
                     <ul className="list-disc list-inside text-gray-700 space-y-2 ml-4">
                       <li>
@@ -95,7 +95,7 @@ export default function TermsConditionsPage() {
                         confidentiality of their account
                       </li>
                       <li>
-                        AIM reserves the right to suspend or terminate
+                        AIMAS reserves the right to suspend or terminate
                         membership for violations of these terms
                       </li>
                     </ul>
@@ -117,7 +117,7 @@ export default function TermsConditionsPage() {
                       5. Intellectual Property Rights
                     </h2>
                     <p className="text-gray-700 leading-relaxed">
-                      Other than the content you own, under these Terms, AIM
+                      Other than the content you own, under these Terms, AIMAS
                       and/or its licensors own all the intellectual property
                       rights and materials contained in this website. You are
                       granted limited license only for purposes of viewing the
@@ -172,7 +172,7 @@ export default function TermsConditionsPage() {
                       8. Limitation of Liability
                     </h2>
                     <p className="text-gray-700 leading-relaxed">
-                      In no event shall AIM, nor its directors, employees,
+                      In no event shall AIMAS, nor its directors, employees,
                       partners, agents, suppliers, or affiliates, be liable for
                       any indirect, incidental, special, consequential, or
                       punitive damages, including without limitation, loss of
@@ -198,7 +198,7 @@ export default function TermsConditionsPage() {
                       10. Changes to Terms
                     </h2>
                     <p className="text-gray-700 leading-relaxed">
-                      AIM reserves the right, at its sole discretion, to modify
+                      AIMAS reserves the right, at its sole discretion, to modify
                       or replace these Terms at any time. If a revision is
                       material, we will try to provide at least 30 days notice
                       prior to any new terms taking effect.

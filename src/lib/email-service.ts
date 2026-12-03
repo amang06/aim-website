@@ -146,7 +146,7 @@ class EmailService {
 
     return await this.sendEmail({
       to: member.contactEmail,
-      subject: "Your AIM Membership Certificate",
+      subject: "Your AIMAS Membership Certificate",
       htmlContent,
       textContent,
       attachments: [
@@ -172,7 +172,7 @@ class EmailService {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your AIM Membership Certificate</title>
+    <title>Your AIMAS Membership Certificate</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -230,16 +230,16 @@ class EmailService {
 </head>
 <body>
     <div class="header">
-        <div class="logo">AIM</div>
-        <h1>Association of Indian Manufacturers</h1>
-        <p>Welcome to the AIM Family!</p>
+        <div class="logo">AIMAS</div>
+        <h1>Association of Indian Manufacturers and Services</h1>
+        <p>Welcome to the AIMAS Family!</p>
     </div>
     
     <div class="content">
         <div class="greeting">Dear ${memberName},</div>
         
         <div class="message">
-            <p>Congratulations! We are delighted to welcome you and <strong>${companyName}</strong> as a valued member of the Association of Indian Manufacturers (AIM).</p>
+            <p>Congratulations! We are delighted to welcome you and <strong>${companyName}</strong> as a valued member of the Association of Indian Manufacturers and Services (AIMAS).</p>
             
             <p>Your membership application has been approved and processed successfully. Please find your official membership certificate attached to this email.</p>
         </div>
@@ -255,7 +255,7 @@ class EmailService {
         </div>
         
         <div class="message">
-            <p>As an AIM member, you now have access to:</p>
+            <p>As an AIMAS member, you now have access to:</p>
             <ul>
                 <li>Industry insights and market research reports</li>
                 <li>Networking opportunities with industry leaders</li>
@@ -280,8 +280,8 @@ class EmailService {
     </div>
     
     <div class="footer">
-        <p>Thank you for choosing AIM. Together, we build a stronger India.</p>
-        <p>&copy; ${new Date().getFullYear()} Association of Indian Manufacturers. All rights reserved.</p>
+        <p>Thank you for choosing AIMAS. Together, we build a stronger India.</p>
+        <p>&copy; ${new Date().getFullYear()} Association of Indian Manufacturers and Services. All rights reserved.</p>
     </div>
 </body>
 </html>
@@ -295,7 +295,7 @@ class EmailService {
     return `
 Dear ${memberName},
 
-Congratulations! We are delighted to welcome you and ${companyName} as a valued member of the Association of Indian Manufacturers (AIM).
+Congratulations! We are delighted to welcome you and ${companyName} as a valued member of the Association of Indian Manufacturers and Services (AIMAS).
 
 Your membership application has been approved and processed successfully. Please find your official membership certificate attached to this email.
 
@@ -305,7 +305,7 @@ What's Next?
 - Join our upcoming events and networking sessions
 - Connect with fellow manufacturers in your industry
 
-As an AIM member, you now have access to:
+As an AIMAS member, you now have access to:
 - Industry insights and market research reports
 - Networking opportunities with industry leaders
 - Government advocacy on behalf of manufacturers
@@ -321,9 +321,9 @@ Email: office@aim.ind.in
 Phone: +91 7428382757
 Website: www.aim.ind.in
 
-Thank you for choosing AIM. Together, we build a stronger India.
+Thank you for choosing AIMAS. Together, we build a stronger India.
 
-© ${new Date().getFullYear()} Association of Indian Manufacturers. All rights reserved.
+© ${new Date().getFullYear()} Association of Indian Manufacturers and Services. All rights reserved.
     `;
   }
 }

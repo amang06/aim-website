@@ -30,11 +30,11 @@ interface NewsCard {
 }
 
 export const metadata: Metadata = {
-  title: "News & Updates | Association of Indian Manufacturers (AIM)",
+  title: "News & Updates | Association of Indian Manufacturers and Services (AIMAS)",
   description:
     "Stay informed about the latest developments in the manufacturing sector. Read our latest news, policy updates, and industry insights.",
   openGraph: {
-    title: "News & Updates | AIM",
+    title: "News & Updates | AIMAS",
     description:
       "Stay informed about the latest developments in the manufacturing sector.",
     url: "https://aim.ind.in/news",
@@ -130,7 +130,7 @@ async function getNews() {
         excerpt: news.excerpt,
         image: getMediaUrl(news.featuredImage),
         category: news.category,
-        author: news.author || "AIM Editorial Team",
+        author: news.author || "AIMAS Editorial Team",
         isBreaking: news.isBreaking || false,
         priority: news.priority || "medium",
         tags: news.tags || [],
