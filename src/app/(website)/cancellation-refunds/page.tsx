@@ -148,12 +148,13 @@ export default function CancellationRefundsPage() {
                       />
                     </svg>
                     <a
-                      href="mailto:office@aim.ind.in"
+                      href="mailto:office@aimas.org.in"
                       className="text-primary-600 hover:text-primary-700"
                     >
-                      office@aim.ind.in
+                      office@aimas.org.in
                     </a>
                   </div>
+                  {/* TEMP: phone hidden
                   <div className="flex items-center space-x-3">
                     <svg
                       className="w-5 h-5 text-gray-400 flex-shrink-0"
@@ -175,6 +176,7 @@ export default function CancellationRefundsPage() {
                       +91 7428382757
                     </a>
                   </div>
+                  */}
                 </div>
               </CardContent>
             </Card>

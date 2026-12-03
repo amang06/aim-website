@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "Association of Indian Manufacturers and Services (AIMAS)",
     description:
       "Empowering Micro, Small and Medium Enterprises (MSMEs) across India",
-    url: "https://aim.ind.in",
+    url: "https://aimas.org.in",
   },
 };
 
@@ -530,7 +530,7 @@ export default async function Home() {
               <div className="flex-shrink-0">
                 <div className="w-32 h-32 rounded-full overflow-hidden relative">
                   <Image
-                    src="/images/leadership/president.webp"
+                    src="/images/leadership/kulmani-gupta.webp"
                     alt="AIMAS President"
                     fill
                     className="object-cover"

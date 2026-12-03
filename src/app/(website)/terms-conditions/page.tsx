@@ -211,8 +211,7 @@ export default function TermsConditionsPage() {
                     </h2>
                     <p className="text-gray-700 leading-relaxed">
                       If you have any questions about these Terms and
-                      Conditions, please contact us at office@aim.ind.in or call
-                      us at +91 7428382757.
+                      Conditions, please contact us at office@aimas.org.in.
                     </p>
                   </section>
                 </div>

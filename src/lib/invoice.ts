@@ -70,7 +70,7 @@ export async function generateGSTInvoice(
   // Load logo
   let logoBase64: string | null = null;
   try {
-    logoBase64 = await loadImageAsBase64("/images/logo.webp");
+    logoBase64 = await loadImageAsBase64("/images/logo.png");
   } catch (error) {
     console.warn("Could not load logo, proceeding without it:", error);
   }
@@ -101,7 +101,7 @@ export async function generateGSTInvoice(
   if (logoBase64) {
     try {
       // Add logo to the left side of header
-      doc.addImage(logoBase64, "WEBP", 20, 20, 25, 25);
+      doc.addImage(logoBase64, "PNG", 20, 20, 25, 25);
     } catch (error) {
       console.warn("Could not add logo to PDF:", error);
     }

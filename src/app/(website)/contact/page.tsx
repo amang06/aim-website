@@ -217,6 +217,7 @@ export default function ContactPage() {
                       </div>
                     </div>
 
+                    {/* TEMP: phone hidden
                     <div className="flex items-center space-x-3">
                       <svg
                         className="w-5 h-5 text-gray-400 flex-shrink-0"
@@ -238,6 +239,7 @@ export default function ContactPage() {
                         +91 7428382757
                       </a>
                     </div>
+                    */}
 
                     <div className="flex items-center space-x-3">
                       <svg
@@ -254,10 +256,10 @@ export default function ContactPage() {
                         />
                       </svg>
                       <a
-                        href="mailto:office@aim.ind.in"
+                        href="mailto:office@aimas.org.in"
                         className="text-primary-600 hover:text-primary-700"
                       >
-                        office@aim.ind.in
+                        office@aimas.org.in
                       </a>
                     </div>
                   </div>

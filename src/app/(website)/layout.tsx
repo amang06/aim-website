@@ -41,21 +41,23 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://aim.ind.in"),
+  metadataBase: new URL("https://aimas.org.in"),
   alternates: {
     canonical: "/",
   },
   icons: {
     icon: [
-      { url: "/favicon.webp", type: "image/webp" },
-      { url: "/images/logo.webp", type: "image/webp", sizes: "32x32" },
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.png", type: "image/png", sizes: "512x512" },
     ],
-    apple: [{ url: "/images/logo.webp", type: "image/webp", sizes: "180x180" }],
+    apple: [
+      { url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
+    ],
   },
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://aim.ind.in",
+    url: "https://aimas.org.in",
     title: "Association of Indian Manufacturers and Services (AIMAS)",
     description:
       "Empowering Micro, Small and Medium Enterprises (MSMEs) across India",
@@ -97,8 +99,8 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="icon" href="/favicon.webp" type="image/webp" />
-        <link rel="apple-touch-icon" href="/images/logo.webp" />
+        <link rel="icon" href="/favicon.png" type="image/png" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
       </head>
       <body className="font-sans antialiased">
         <a href="#main-content" className="skip-link">

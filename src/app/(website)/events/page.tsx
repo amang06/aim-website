@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "Events | AIMAS",
     description:
       "Join us for exclusive events, workshops, and networking opportunities.",
-    url: "https://aim.ind.in/events",
+    url: "https://aimas.org.in/events",
   },
 };
 

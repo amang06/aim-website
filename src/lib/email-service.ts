@@ -31,7 +31,7 @@ class EmailService {
         secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY!,
       },
     });
-    this.fromEmail = process.env.FROM_EMAIL || "office@aim.ind.in";
+    this.fromEmail = process.env.FROM_EMAIL || "office@aimas.org.in";
   }
 
   async sendEmail(options: SendEmailOptions): Promise<boolean> {
@@ -273,9 +273,8 @@ class EmailService {
         
         <div class="contact-info">
             <strong>Contact Information:</strong><br>
-            Email: office@aim.ind.in<br>
-            Phone: +91 7428382757<br>
-            Website: www.aim.ind.in
+            Email: office@aimas.org.in<br>
+            Website: www.aimas.org.in
         </div>
     </div>
     
@@ -317,9 +316,8 @@ We look forward to supporting your business growth and fostering innovation in I
 If you have any questions or need assistance, please don't hesitate to contact us.
 
 Contact Information:
-Email: office@aim.ind.in
-Phone: +91 7428382757
-Website: www.aim.ind.in
+Email: office@aimas.org.in
+Website: www.aimas.org.in
 
 Thank you for choosing AIMAS. Together, we build a stronger India.
 

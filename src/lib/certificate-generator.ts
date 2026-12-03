@@ -51,10 +51,10 @@ export async function generateCertificate(
 
   // Header - AIMAS Logo (image-based) - Load and display actual logo
   try {
-    const logoPath = path.join(process.cwd(), "public", "images", "logo.webp");
+    const logoPath = path.join(process.cwd(), "public", "images", "logo.png");
     const logoBuffer = fs.readFileSync(logoPath);
     const logoBase64 = logoBuffer.toString("base64");
-    const logoDataUrl = `data:image/webp;base64,${logoBase64}`;
+    const logoDataUrl = `data:image/png;base64,${logoBase64}`;
 
     // Logo dimensions and positioning
     const logoWidth = 24; // Adjust size as needed
@@ -62,7 +62,7 @@ export async function generateCertificate(
     const logoX = (pageWidth - logoWidth) / 2;
     const logoY = margin + 8;
 
-    doc.addImage(logoDataUrl, "WEBP", logoX, logoY, logoWidth, logoHeight);
+    doc.addImage(logoDataUrl, "PNG", logoX, logoY, logoWidth, logoHeight);
   } catch (error) {
     // Fallback to text logo if image fails to load
     console.warn("Failed to load logo image, using text fallback:", error);

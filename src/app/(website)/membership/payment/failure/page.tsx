@@ -221,13 +221,14 @@ function PaymentFailurePageContent() {
                     <span className="text-blue-800">
                       Email us at{" "}
                       <a
-                        href="mailto:support@aim.ind.in"
+                        href="mailto:support@aimas.org.in"
                         className="font-semibold hover:underline"
                       >
-                        support@aim.ind.in
+                        support@aimas.org.in
                       </a>
                     </span>
                   </div>
+                  {/* TEMP: phone hidden
                   <div className="flex items-center">
                     <Phone className="w-5 h-5 text-blue-600 mr-3" />
                     <span className="text-blue-800">
@@ -240,6 +241,7 @@ function PaymentFailurePageContent() {
                       </a>
                     </span>
                   </div>
+                  */}
                 </div>
               </div>
             </CardContent>

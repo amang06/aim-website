@@ -129,7 +129,7 @@ export async function POST(request: NextRequest) {
         baseUrl = `https://${process.env.VERCEL_URL}`;
       } else if (process.env.NODE_ENV === "production") {
         // Fallback for production
-        baseUrl = "https://aim.ind.in";
+        baseUrl = "https://aimas.org.in";
       } else {
         baseUrl = request.nextUrl.origin;
       }
@@ -275,7 +275,7 @@ export async function GET(request: NextRequest) {
         baseUrl = `https://${process.env.VERCEL_URL}`;
       } else if (process.env.NODE_ENV === "production") {
         // Fallback for production
-        baseUrl = "https://aim.ind.in";
+        baseUrl = "https://aimas.org.in";
       } else {
         baseUrl = request.nextUrl.origin;
       }

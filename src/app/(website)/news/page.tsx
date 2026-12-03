@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     title: "News & Updates | AIMAS",
     description:
       "Stay informed about the latest developments in the manufacturing sector.",
-    url: "https://aim.ind.in/news",
+    url: "https://aimas.org.in/news",
   },
 };
 

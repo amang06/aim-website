@@ -27,14 +27,14 @@ const Footer = () => {
     <footer className="bg-gray-900 text-white">
       {/* Main Footer Content */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
           {/* AIMAS Info */}
-          <div className="lg:col-span-1">
+          <div className="lg:col-span-2">
             <div className="flex items-center space-x-3 mb-4">
               <Image
                 height={40}
                 width={40}
-                src="/images/logo.webp"
+                src="/images/logo-emblem-white.png"
                 alt="AIMAS Logo"
                 className="w-10 h-10 object-contain"
               />
@@ -178,13 +178,14 @@ const Footer = () => {
                 </svg>
                 <div>
                   <p className="text-gray-300 text-sm">
-                    68/3-4, Mill Road, Aishbagh
+                    B-609,610 Logix Technova, Sector-132, 
                     <br />
-                    Lucknow-226004 U.P. (India)
+                    Noida, U.P. (India) 201304
                   </p>
                 </div>
               </div>
 
+              {/* TEMP: phone hidden
               <div className="flex items-center space-x-3">
                 <svg
                   className="h-5 w-5 text-primary-400 flex-shrink-0"
@@ -206,6 +207,7 @@ const Footer = () => {
                   +91 7428382757
                 </a>
               </div>
+              */}
 
               <div className="flex items-center space-x-3">
                 <svg
@@ -222,10 +224,10 @@ const Footer = () => {
                   />
                 </svg>
                 <a
-                  href="mailto:office@aim.ind.in"
+                  href="mailto:office@aimas.org.in"
                   className="text-gray-300 hover:text-primary-400 transition-colors text-sm"
                 >
-                  office@aim.ind.in
+                  office@aimas.org.in
                 </a>
               </div>
             </div>
