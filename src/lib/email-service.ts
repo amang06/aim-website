@@ -17,6 +17,7 @@ interface SendEmailOptions {
   htmlContent: string;
   textContent?: string;
   attachments?: EmailAttachment[];
+  replyTo?: string;
 }
 
 class EmailService {
@@ -53,6 +54,7 @@ class EmailService {
       Destination: {
         ToAddresses: [options.to],
       },
+      ReplyToAddresses: options.replyTo ? [options.replyTo] : undefined,
       Message: {
         Subject: {
           Data: options.subject,
@@ -126,6 +128,61 @@ class EmailService {
 
     const result = await this.sesClient.send(command);
     return !!result.MessageId;
+  }
+
+  async sendContactMessage(data: {
+    firstName: string;
+    lastName: string;
+    email: string;
+    phone?: string;
+    company?: string;
+    subject: string;
+    message: string;
+  }): Promise<boolean> {
+    const esc = (v: string) =>
+      v
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    const name = `${data.firstName} ${data.lastName}`;
+    const to = process.env.CONTACT_TO_EMAIL || "office@aimas.org.in";
+
+    const htmlContent = `<!DOCTYPE html>
+<html>
+<body style="font-family: Arial, sans-serif; color: #222; line-height: 1.5;">
+  <h2 style="color: #0B2D6B;">New contact form message</h2>
+  <table cellpadding="6" style="border-collapse: collapse;">
+    <tr><td><strong>Name</strong></td><td>${esc(name)}</td></tr>
+    <tr><td><strong>Email</strong></td><td>${esc(data.email)}</td></tr>
+    <tr><td><strong>Phone</strong></td><td>${esc(data.phone || "-")}</td></tr>
+    <tr><td><strong>Company</strong></td><td>${esc(data.company || "-")}</td></tr>
+    <tr><td><strong>Subject</strong></td><td>${esc(data.subject)}</td></tr>
+  </table>
+  <h3>Message</h3>
+  <p style="white-space: pre-wrap;">${esc(data.message)}</p>
+</body>
+</html>`;
+
+    const textContent = `New contact form message
+
+Name: ${name}
+Email: ${data.email}
+Phone: ${data.phone || "-"}
+Company: ${data.company || "-"}
+Subject: ${data.subject}
+
+Message:
+${data.message}
+`;
+
+    return this.sendEmail({
+      to,
+      subject: `[AIMAS Website] ${data.subject} - ${name}`.replace(/[\r\n]+/g, " "),
+      htmlContent,
+      textContent,
+      replyTo: data.email,
+    });
   }
 
   async sendMembershipCertificate(
