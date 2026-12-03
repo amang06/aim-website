@@ -40,7 +40,7 @@ export default function ContactPage() {
               <h2 className="text-3xl font-bold text-gray-900 mb-6">
                 Send us a Message
               </h2>
-              <ContactForm />
+              <ContactForm siteKey={process.env.RECAPTCHA_SITE_KEY} />
             </div>
 
             {/* Contact Information */}

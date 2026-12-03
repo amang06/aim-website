@@ -1,9 +1,32 @@
 "use client";
 
 import { useState } from "react";
+import Script from "next/script";
 import { Button } from "@/components/ui/button";
 
-export default function ContactForm() {
+declare global {
+  interface Window {
+    grecaptcha?: {
+      ready: (cb: () => void) => void;
+      execute: (siteKey: string, opts: { action: string }) => Promise<string>;
+    };
+  }
+}
+
+function getRecaptchaToken(SITE_KEY?: string): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const g = window.grecaptcha;
+    if (!SITE_KEY || !g) {
+      reject(new Error("Security check failed to load. Please refresh."));
+      return;
+    }
+    g.ready(() => {
+      g.execute(SITE_KEY, { action: "contact" }).then(resolve, reject);
+    });
+  });
+}
+
+export default function ContactForm({ siteKey }: { siteKey?: string }) {
   const [status, setStatus] = useState<
     "idle" | "sending" | "success" | "error"
   >("idle");
@@ -15,10 +38,14 @@ export default function ContactForm() {
     setStatus("sending");
     setError("");
     try {
+      const recaptchaToken = await getRecaptchaToken(siteKey);
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        body: JSON.stringify({
+          ...Object.fromEntries(new FormData(form)),
+          recaptchaToken,
+        }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || "Something went wrong.");
@@ -34,6 +61,12 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-6">
+      {siteKey && (
+        <Script
+          src={`https://www.google.com/recaptcha/api.js?render=${siteKey}`}
+          strategy="lazyOnload"
+        />
+      )}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div>
           <label
@@ -176,6 +209,28 @@ export default function ContactForm() {
       >
         {status === "sending" ? "Sending..." : "Send Message"}
       </Button>
+
+      <p className="text-xs text-gray-500">
+        This site is protected by reCAPTCHA and the Google{" "}
+        <a
+          href="https://policies.google.com/privacy"
+          className="underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Privacy Policy
+        </a>{" "}
+        and{" "}
+        <a
+          href="https://policies.google.com/terms"
+          className="underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Terms of Service
+        </a>{" "}
+        apply.
+      </p>
 
       {status === "success" && (
         <p role="status" className="text-green-700 text-sm">

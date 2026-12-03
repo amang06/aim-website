@@ -21,6 +21,36 @@ const SUBJECTS: Record<string, string> = {
   other: "Other",
 };
 
+const MIN_SCORE = 0.5;
+
+async function verifyRecaptcha(token: string): Promise<boolean> {
+  const secret = process.env.RECAPTCHA_SECRET_KEY;
+  if (!secret) {
+    // Allow local development without keys; never skip in production.
+    if (process.env.NODE_ENV !== "production") return true;
+    console.error("RECAPTCHA_SECRET_KEY is not set");
+    return false;
+  }
+  if (!token) return false;
+  try {
+    const res = await fetch("https://www.google.com/recaptcha/api/siteverify", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({ secret, response: token }),
+    });
+    const data = await res.json();
+    return (
+      data.success === true &&
+      data.action === "contact" &&
+      typeof data.score === "number" &&
+      data.score >= MIN_SCORE
+    );
+  } catch (error) {
+    console.error("reCAPTCHA verification failed:", error);
+    return false;
+  }
+}
+
 export async function POST(request: Request) {
   let body: Record<string, unknown>;
   try {
@@ -32,6 +62,15 @@ export async function POST(request: Request) {
   // Honeypot: bots fill this hidden field. Pretend success.
   if (typeof body.website === "string" && body.website.trim() !== "") {
     return NextResponse.json({ success: true });
+  }
+
+  const recaptchaToken =
+    typeof body.recaptchaToken === "string" ? body.recaptchaToken : "";
+  if (!(await verifyRecaptcha(recaptchaToken))) {
+    return NextResponse.json(
+      { error: "Security check failed. Please refresh and try again." },
+      { status: 400 }
+    );
   }
 
   const get = (key: keyof typeof LIMITS) =>
