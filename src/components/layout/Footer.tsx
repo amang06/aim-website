@@ -178,9 +178,11 @@ const Footer = () => {
                 </svg>
                 <div>
                   <p className="text-gray-300 text-sm">
-                    B-609,610 Logix Technova, Sector-132, 
+                    Office No. 402, 4th Floor, Shivam Corporate House,
                     <br />
-                    Noida, U.P. (India) 201304
+                    Opp. ISKCON Temple, S.G. Highway,
+                    <br />
+                    Ahmedabad - 380015, Gujarat.
                   </p>
                 </div>
               </div>

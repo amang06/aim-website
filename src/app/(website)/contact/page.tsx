@@ -53,7 +53,7 @@ export default function ContactPage() {
               <Card className="mb-8">
                 <CardHeader>
                   <CardTitle>Head Office</CardTitle>
-                  <CardDescription>New Delhi</CardDescription>
+                  <CardDescription>Ahmedabad</CardDescription>
                 </CardHeader>
                 <CardContent>
                   <div className="space-y-4">
@@ -79,11 +79,11 @@ export default function ContactPage() {
                       </svg>
                       <div>
                         <p className="text-gray-700">
-                          B-609,610 Logix Technova, Sector-132
+                          Office No. 402, 4th Floor, Shivam Corporate House,
                           <br />
-                          Noida, Uttar Pradesh - 201304
+                          Opp. ISKCON Temple, S.G. Highway,
                           <br />
-                          India
+                          Ahmedabad - 380015, Gujarat.
                         </p>
                       </div>
                     </div>
