@@ -54,6 +54,7 @@ const Footer = () => {
             </p>
 
             {/* Social Media */}
+            {/* TEMP: social media handles hidden
             <div className="flex space-x-4">
               <a
                 href="https://www.facebook.com/aimaukm/"
@@ -116,6 +117,7 @@ const Footer = () => {
                 </svg>
               </a>
             </div>
+            */}
           </div>
 
           {/* Quick Links */}

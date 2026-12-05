@@ -132,6 +132,7 @@ const Header = () => {
 
           {/* Search and Social Icons */}
           <div className="hidden lg:flex items-center space-x-3">
+            {/* TEMP: social media handles hidden
             <div className="flex space-x-2">
               <a
                 href="https://www.facebook.com/aimaukm/"
@@ -194,6 +195,7 @@ const Header = () => {
                 </svg>
               </a>
             </div>
+            */}
           </div>
 
           {/* Mobile menu button */}
