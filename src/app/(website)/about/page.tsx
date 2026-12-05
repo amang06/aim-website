@@ -15,16 +15,19 @@ export const metadata: Metadata = {
     "Learn about AIMAS&apos;s mission, vision, history, and leadership. Discover how we empower MSMEs across India through advocacy and support services.",
 };
 
-const leadership = [
+const leadership: {
+  name: string;
+  position: string;
+  image: string;
+  bio: string;
+  linkedin?: string;
+  personalWebsite?: string;
+}[] = [
   {
-    name: "Kulmani Gupta",
-    position: "President",
-    image: "/images/leadership/kulmani-gupta.webp",
-    bio: "Mr Kulmani Gupta serves as the President of the Association of Indian Manufacturers and Services (AIMAS), bringing 27 years of industry experience and technological expertise to the organization.\n\nA distinguished technopreneur, Mr Gupta is a thoughtful brand strategist with 20 years of experience in implementing new technologies, building comprehensive solutions, and providing exceptional client services.\n\nKnown for his unprecedented networking skills, ambitious drive, and outstanding client servicing abilities, Mr Gupta founded Skynetiks Technologies (P) Ltd from the ground up and has successfully transformed it from a startup into one of India's established solution implementing companies.\n\nHis expertise spans across digital transformation, technology consulting, and business process optimization.\n\nAs President of AIMAS, Mr Gupta plays a crucial role in driving technological innovation within the manufacturing sector, helping MSMEs adopt modern technologies, and creating digital transformation strategies that enhance competitiveness. His deep understanding of both technology and business processes enables him to bridge the gap between traditional manufacturing and modern digital solutions, making him an essential leader in AIMAS's mission to modernize Indian manufacturing.",
-    // company: "Skynetiks Technologies (P) Ltd",
-    // companyWebsite: "https://skynetiks.com",
-    linkedin: "https://linkedin.com/in/kulmanigupta",
-    personalWebsite: "https://kulmanigupta.com",
+    name: "Mr. Mahesh Chand",
+    position: "Founder & President",
+    image: "/images/leadership/mahesh-chand.png",
+    bio: "Mr. Mahesh Chand is a Gujarat-based entrepreneur and a respected name in India's import-export trade. Rooted in Gujarat's long tradition of commerce, he has built his career on connecting Indian businesses with global markets, and has seen first-hand the challenges Indian industries face in reaching them.\n\nThrough years of working across borders, Mr. Chand came to believe that India's Micro, Small and Medium Enterprises (MSMEs) have the talent and capability to compete globally, but often lack the access, guidance and collective voice to do so.\n\nThat conviction led him to found the Association of Indian Manufacturers and Services (AIMAS), an organization created for the betterment of Indian industries and MSMEs. Under his leadership, AIMAS works to open doors to new markets, encourage fair trade practices, and advocate for policies that support small businesses.\n\nAs President, Mr. Chand continues to champion a simple idea: when Indian enterprises stand together, they grow stronger, create more jobs, and carry the \"Made in India\" name to the world.",
   },
 ];
 
@@ -320,8 +323,8 @@ export default function AboutPage() {
                           src={leader.image}
                           alt={`${leader.name} - ${leader.position}`}
                           fill
-                          className="object-cover"
-                          sizes="80px"
+                          className="object-cover object-top"
+                          sizes="112px"
                         />
                       </div>
                     </div>

@@ -530,10 +530,10 @@ export default async function Home() {
               <div className="flex-shrink-0">
                 <div className="w-32 h-32 rounded-full overflow-hidden relative">
                   <Image
-                    src="/images/leadership/kulmani-gupta.webp"
-                    alt="AIMAS President"
+                    src="/images/leadership/mahesh-chand.png"
+                    alt="Mr. Mahesh Chand, AIMAS President"
                     fill
-                    className="object-cover"
+                    className="object-cover object-top"
                     sizes="128px"
                   />
                 </div>
@@ -541,34 +541,34 @@ export default async function Home() {
 
               <div className="flex-1 text-gray-700 leading-relaxed space-y-4">
                 <p className="text-lg italic">
-                  I am honored and privileged to serve as the President of the
-                  Association of Indian Manufacturers and Services (AIMAS). Together, we embark
-                  on a journey to empower Indian manufacturers and drive global
-                  excellence in the ever-evolving landscape of the manufacturing
-                  industry.
+                  Having spent my career in import and export, I have seen
+                  how much Indian enterprises can achieve when they get the
+                  right access and support. I founded the Association of
+                  Indian Manufacturers and Services (AIMAS) to give our
+                  industries, and especially our MSMEs, a stronger
+                  foundation for growth.
                 </p>
 
                 <p className="italic">
-                  At AIMAS, our mission is clear: to foster a vibrant
-                  manufacturing ecosystem that thrives on innovation,
-                  sustainability, and competitiveness. As President, my focus is
-                  on advocating for policies that support our members, creating
-                  a conducive environment for growth and success.
+                  Our mission is to build a manufacturing and services
+                  ecosystem that is innovative, sustainable and globally
+                  competitive. As President, I am committed to advocating for
+                  policies that serve our members and to creating an
+                  environment where every enterprise, big or small, can
+                  thrive.
                 </p>
 
                 <p className="italic">
-                  I invite each one of you to join AIMAS and be part of a united
-                  front that amplifies our collective voice. Together, we can
-                  shape policies, influence regulations, and bring about
-                  positive change. Through our network and collaborations, we
-                  will unlock new opportunities, forge strategic partnerships,
-                  and expand our reach both domestically and internationally.
+                  I invite you to join AIMAS and add your voice to ours.
+                  Together we can shape better policies, open new markets,
+                  build strategic partnerships and take Indian businesses
+                  further, at home and abroad.
                 </p>
 
                 <div className="pt-4">
                   <p className="font-semibold text-primary-600">
-                    Mr. Kulmani Gupta<br></br>
-                    AIMAS President
+                    Mr. Mahesh Chand<br></br>
+                    AIMAS Founder &amp; President
                   </p>
                 </div>
               </div>
