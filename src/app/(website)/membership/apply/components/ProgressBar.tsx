@@ -24,10 +24,10 @@ export default function ProgressBar({ currentStep }: ProgressBarProps) {
           >
             1
           </div>
-          <span className="ml-2 font-medium">Select Type</span>
+          <span className="sr-only sm:not-sr-only sm:ml-2 font-medium">Select Type</span>
         </div>
         <div
-          className={`flex-1 h-1 mx-4 ${
+          className={`flex-1 h-1 mx-2 sm:mx-4 ${
             currentStep >= 2 ? "bg-primary-600" : "bg-gray-300"
           }`}
         ></div>
@@ -45,10 +45,10 @@ export default function ProgressBar({ currentStep }: ProgressBarProps) {
           >
             2
           </div>
-          <span className="ml-2 font-medium">Company Info</span>
+          <span className="sr-only sm:not-sr-only sm:ml-2 font-medium">Company Info</span>
         </div>
         <div
-          className={`flex-1 h-1 mx-4 ${
+          className={`flex-1 h-1 mx-2 sm:mx-4 ${
             currentStep >= 3 ? "bg-primary-600" : "bg-gray-300"
           }`}
         ></div>
@@ -66,10 +66,10 @@ export default function ProgressBar({ currentStep }: ProgressBarProps) {
           >
             3
           </div>
-          <span className="ml-2 font-medium">Contact Info</span>
+          <span className="sr-only sm:not-sr-only sm:ml-2 font-medium">Contact Info</span>
         </div>
         <div
-          className={`flex-1 h-1 mx-4 ${
+          className={`flex-1 h-1 mx-2 sm:mx-4 ${
             currentStep >= 4 ? "bg-primary-600" : "bg-gray-300"
           }`}
         ></div>
@@ -87,7 +87,7 @@ export default function ProgressBar({ currentStep }: ProgressBarProps) {
           >
             4
           </div>
-          <span className="ml-2 font-medium">Review</span>
+          <span className="sr-only sm:not-sr-only sm:ml-2 font-medium">Review</span>
         </div>
       </div>
     </div>

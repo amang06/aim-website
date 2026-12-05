@@ -57,7 +57,22 @@ const HeroSection: React.FC<HeroSectionProps> = ({
   const currentSlideData = slides[currentSlide];
 
   return (
-    <section className="relative bg-gradient-to-br from-primary-600 to-primary-800 text-white h-[85vh] flex items-center justify-center">
+    <section className="relative bg-gradient-to-br from-primary-800 via-primary-800 to-primary-900 text-white min-h-[85vh] py-24 md:py-0 flex items-center justify-center">
+      {/* Subtle texture */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 z-0 opacity-[0.07]"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 1px 1px, #ffffff 1px, transparent 0)",
+          backgroundSize: "22px 22px",
+        }}
+      />
+      <div
+        aria-hidden="true"
+        className="absolute bottom-0 left-0 right-0 h-1 bg-saffron-500 z-10"
+      />
+
       {/* Background Image */}
       {currentSlideData.backgroundImage && (
         <div className="absolute inset-0 z-0">
@@ -68,7 +83,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
             }}
           />
           {currentSlideData.overlay !== false && (
-            <div className="absolute inset-0 bg-black bg-opacity-50" />
+            <div className="absolute inset-0 bg-primary-900/75" />
           )}
         </div>
       )}
@@ -77,16 +92,16 @@ const HeroSection: React.FC<HeroSectionProps> = ({
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl text-center" key={currentSlide}>
           <div className="mb-6 animate-fade-in">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4 animate-fade-in">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4 animate-fade-in">
               {currentSlideData.title}
             </h1>
-            <p className="text-xl md:text-2xl font-medium text-primary-100 mb-6 animate-fade-in">
+            <p className="text-lg md:text-2xl font-medium text-primary-200 mb-6 animate-fade-in">
               {currentSlideData.subtitle}
             </p>
           </div>
 
           {currentSlideData.description && (
-            <p className="text-lg text-primary-100 mb-8 leading-relaxed animate-fade-in">
+            <p className="text-base md:text-lg text-primary-200 mb-8 leading-relaxed animate-fade-in">
               {currentSlideData.description}
             </p>
           )}
@@ -96,7 +111,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
               href={currentSlideData.ctaHref || "/about"}
               size="lg"
               variant="secondary"
-              className="bg-green-500 text-primary hover:bg-green-400"
+              className="bg-saffron-500 text-primary-900 font-semibold hover:bg-saffron-400"
               showArrow={false}
               text={currentSlideData.ctaText || "Learn More"}
             />
@@ -114,7 +129,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
       {/* Navigation Arrows */}
       <button
         onClick={goToPrevSlide}
-        className="absolute left-4 top-1/2 transform -translate-y-1/2 z-20 bg-black bg-opacity-50 hover:bg-opacity-75 text-white p-3 rounded-full transition-all duration-200"
+        className="hidden md:block absolute left-4 top-1/2 transform -translate-y-1/2 z-20 bg-primary-900/50 hover:bg-primary-900/80 border border-white/20 text-white backdrop-blur-sm p-3 rounded-full transition-all duration-200"
         aria-label="Previous slide"
       >
         <svg
@@ -134,7 +149,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
 
       <button
         onClick={goToNextSlide}
-        className="absolute right-4 top-1/2 transform -translate-y-1/2 z-20 bg-black bg-opacity-50 hover:bg-opacity-75 text-white p-3 rounded-full transition-all duration-200"
+        className="hidden md:block absolute right-4 top-1/2 transform -translate-y-1/2 z-20 bg-primary-900/50 hover:bg-primary-900/80 border border-white/20 text-white backdrop-blur-sm p-3 rounded-full transition-all duration-200"
         aria-label="Next slide"
       >
         <svg
@@ -153,15 +168,15 @@ const HeroSection: React.FC<HeroSectionProps> = ({
       </button>
 
       {/* Slide Indicators */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 flex space-x-2">
+      <div className="absolute bottom-6 md:bottom-8 left-1/2 transform -translate-x-1/2 z-20 flex space-x-2">
         {slides.map((_, index) => (
           <button
             key={index}
             onClick={() => goToSlide(index)}
-            className={`w-3 h-3 rounded-full transition-all duration-200 ${
+            className={`w-2.5 h-2.5 rounded-full transition-all duration-200 ${
               index === currentSlide
                 ? "bg-white"
-                : "bg-white bg-opacity-50 hover:bg-opacity-75"
+                : "bg-white/40 hover:bg-white/70"
             }`}
             aria-label={`Go to slide ${index + 1}`}
           />
@@ -171,7 +186,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
       {/* Pause/Play Button */}
       <button
         onClick={() => setIsAutoPlaying(!isAutoPlaying)}
-        className="absolute top-8 right-8 z-20 bg-black bg-opacity-50 hover:bg-opacity-75 text-white p-2 rounded-full transition-all duration-200"
+        className="absolute top-4 right-4 md:top-8 md:right-8 z-20 bg-primary-900/50 hover:bg-primary-900/80 border border-white/20 text-white backdrop-blur-sm p-2 rounded-full transition-all duration-200"
         aria-label={isAutoPlaying ? "Pause slideshow" : "Play slideshow"}
       >
         <svg

@@ -57,14 +57,14 @@ const Header = () => {
   };
 
   return (
-    <header className="bg-white shadow-md sticky top-0 z-50">
+    <header className="bg-white border-b border-gray-200 shadow-sm sticky top-0 z-50">
       {/* Announcement Banner */}
-      <div className="bg-primary-600 text-white py-2 px-4 text-center text-sm">
+      <div className="bg-primary-900 text-primary-100 py-2 px-3 text-center text-[11px] sm:text-xs leading-snug tracking-wide">
         <p>
           🎉 Join AIMAS and grow your business worldwide!
           <Link
             href="/membership/apply"
-            className="underline ml-2 hover:text-primary-100"
+            className="underline underline-offset-2 ml-2 font-semibold text-saffron-400 hover:text-white"
           >
             Join Now
           </Link>
@@ -75,7 +75,7 @@ const Header = () => {
       <div className="max-w-7xl h-24 mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-full">
           {/* Logo */}
-          <div className="flex-shrink-0">
+          <div className="min-w-0">
             <Link href="/" className="flex items-center space-x-2">
               <Image
                 height={56}
@@ -84,11 +84,11 @@ const Header = () => {
                 alt="AIMAS Logo"
                 className="h-14 w-auto object-contain"
               />
-              <div className="hidden sm:block">
-                <h1 className="text-lg font-bold text-gray-900">
+              <div>
+                <h1 className="font-display text-[0.8rem] sm:text-lg font-bold leading-tight text-primary-900">
                   Association of Indian <br></br> Manufacturers and Services
                 </h1>
-                <p className="text-xs text-gray-600">
+                <p className="hidden sm:block text-xs text-gray-600 tracking-wide mt-0.5">
                   Empowering MSMEs in India
                 </p>
               </div>
@@ -101,14 +101,14 @@ const Header = () => {
               <div key={item.name} className="relative group">
                 <Link
                   href={item.href}
-                  className="text-gray-700 hover:text-primary-600 px-2 py-2 text-sm font-medium transition-colors duration-200"
+                  className="text-gray-700 hover:text-primary-800 px-1 py-2 text-sm font-semibold tracking-wide border-b-2 border-transparent hover:border-saffron-500 transition-colors duration-200"
                 >
                   {item.name}
                 </Link>
 
                 {/* Dropdown Menu */}
                 {item.submenu && (
-                  <div className="absolute left-0 mt-2 w-56 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                  <div className="absolute left-0 mt-2 w-60 bg-white rounded-sm shadow-lg border border-gray-200 border-t-2 border-t-saffron-500 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                     <div className="py-2">
                       {item.submenu.map((subItem) => (
                         <Link
@@ -202,12 +202,12 @@ const Header = () => {
           <div className="lg:hidden">
             <button
               type="button"
-              className="text-gray-400 hover:text-gray-500 focus:outline-none focus:text-gray-500"
+              className="inline-flex items-center justify-center h-11 w-11 -mr-2 text-primary-800 hover:text-primary-600 focus:outline-none"
               aria-label="Toggle menu"
               onClick={toggleMenu}
             >
               <svg
-                className="h-5 w-5"
+                className="h-6 w-6"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
@@ -236,19 +236,19 @@ const Header = () => {
       {/* Mobile Navigation */}
       {isMenuOpen && (
         <div className="lg:hidden">
-          <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+          <div className="px-2 pt-2 pb-4 space-y-1 sm:px-3 bg-white border-t border-gray-200 max-h-[calc(100vh-8.5rem)] overflow-y-auto">
             {navigation.map((item) => (
               <div key={item.name}>
                 <Link
                   href={item.href}
-                  className="text-gray-700 hover:text-primary-600 block px-3 py-2 text-base font-medium"
+                  className="text-primary-900 hover:text-primary-600 block px-3 py-3 text-base font-semibold"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {item.name}
                 </Link>
 
                 {item.submenu && (
-                  <div className="pl-4 space-y-1">
+                  <div className="pl-4 ml-3 space-y-0.5 border-l-2 border-saffron-500/60">
                     {item.submenu.map((subItem) => (
                       <Link
                         key={subItem.name}
@@ -257,7 +257,7 @@ const Header = () => {
                         rel={
                           subItem.external ? "noopener noreferrer" : undefined
                         }
-                        className="text-gray-600 hover:text-primary-600 block px-3 py-2 text-sm"
+                        className="text-gray-600 hover:text-primary-600 block px-3 py-2.5 text-sm"
                         onClick={() => setIsMenuOpen(false)}
                       >
                         {subItem.name}

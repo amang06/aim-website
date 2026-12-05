@@ -338,7 +338,7 @@ export default async function Home() {
       {/* Upcoming Events Section */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center mb-12">
+          <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4 mb-12">
             <div>
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
                 Upcoming Events
@@ -440,7 +440,7 @@ export default async function Home() {
       {/* Latest News Section */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center mb-12">
+          <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4 mb-12">
             <div>
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
                 Latest News & Updates
@@ -522,10 +522,10 @@ export default async function Home() {
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
               Message from President
             </h2>
-            <div className="w-24 h-1 bg-primary-600 mx-auto"></div>
+            <div className="w-16 h-[3px] bg-saffron-500 mx-auto"></div>
           </div>
 
-          <div className="bg-white rounded-lg shadow-lg p-8 md:p-12">
+          <div className="bg-white rounded-lg shadow-lg border border-gray-200 p-6 sm:p-8 md:p-12">
             <div className="flex flex-col md:flex-row items-center md:items-start space-y-6 md:space-y-0 md:space-x-8">
               <div className="flex-shrink-0">
                 <div className="w-32 h-32 rounded-full overflow-hidden relative">
@@ -592,7 +592,7 @@ export default async function Home() {
               href="/membership/apply"
               size="lg"
               text="Apply for Membership"
-              className="bg-green-500 text-white hover:bg-green-400"
+              className="bg-saffron-500 text-primary-900 font-semibold hover:bg-saffron-400"
             />
             <Link href="/contact">
               <Button
